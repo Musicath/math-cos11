@@ -26,7 +26,7 @@ Claude Code 用 `~/.claude/skills/<name>/SKILL.md`，或打包 zip 上传。
 
 ## 用法
 
-说"用羽弦数学讲解讲这道题"，或直接贴题目。
+说"用羽弦数学讲解讲这道题"，或直接贴题目。agent 环境会直接生成 .html 文件；聊天界面输出 HTML 代码，由你保存。
 
 ## 注意
 

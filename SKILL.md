@@ -18,7 +18,11 @@ description: 羽弦数学讲解：当用户要求讲解数学题、生成教学�
 
 ## 输出形态（优先级从高到低）
 
-1. **可交互 HTML（默认）**：输出完整 HTML 文件，`<details>` 折叠、公式用 MathJax，并内联下面的最小样式（不要自创样式）：
+1. **可交互 HTML（默认）**
+   - **有写文件能力的 agent**：直接把完整 HTML 写进工作区，例如 `讲解-<题目简称>.html`，并告诉用户文件路径；
+   - **只能输出文本的聊天模型**：输出完整 HTML 代码块，并提示"复制保存为 .html 后打开"。
+
+   两种情况都要：`<details>` 折叠、公式用 MathJax、内联下面的最小样式（不要自创样式）：
 
    ```css
    body{max-width:820px;margin:0 auto;padding:44px 26px 90px;background:#fdfdfc;color:#1f2328;font-family:"Noto Serif SC","Songti SC",Georgia,serif;font-size:17.5px;line-height:1.9}
