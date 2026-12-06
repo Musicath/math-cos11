@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{标题}}</title>
+<!-- 用法：把 {{...}} 换成你的内容；步骤块可复制多份。样式已调好，无需改动。 -->
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$','$']], displayMath: [['$$','$$']] },
+  svg: { fontCache: 'global' }
+};
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<style>
+  :root { --fg:#1f2328; --bg:#fdfdfc; --accent:#b4531f; --muted:#6b7280; --line:#e5e7eb; --soft:#f9f8f5; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; max-width: 860px; padding: 48px 28px 96px;
+    background: var(--bg); color: var(--fg);
+    font-family: "Noto Serif SC", "Songti SC", "Source Han Serif SC", Georgia, serif;
+    font-size: 17.5px; line-height: 1.95;
+  }
+  h1 { font-size: 1.5em; line-height: 1.5; border-bottom: 3px solid var(--accent); padding-bottom: .5em; }
+  h2 { font-size: 1.2em; margin-top: 2.4em; padding-left: .55em; border-left: 4px solid var(--accent); }
+  blockquote {
+    margin: 1.2em 0; padding: .7em 1.1em; background: #fbf7f2;
+    border-left: 4px solid #e0c3a5; color: #4b3a2c; font-size: .97em;
+  }
+  blockquote p { margin: .45em 0; }
+  hr { border: none; border-top: 1px solid var(--line); margin: 2.6em 0; }
+  strong { color: #111; }
+  .kicker { color: var(--muted); font-size: .9em; letter-spacing: .05em; }
+  .roadmap { color: var(--muted); font-size: .92em; letter-spacing: .02em; }
+
+  details.step {
+    margin: .85em 0; background: #fff; border: 1px solid var(--line);
+    border-radius: 10px; padding: 0; overflow: hidden;
+  }
+  details.step[open] { border-color: #dcc7ae; box-shadow: 0 1px 6px rgba(0,0,0,.04); }
+  details.step > summary {
+    cursor: pointer; list-style: none; padding: .8em 1.1em;
+    display: block; user-select: none;
+  }
+  details.step > summary::-webkit-details-marker { display: none; }
+  details.step > summary::before {
+    content: "▸"; color: var(--accent); font-size: .9em; margin-right: .55em;
+    display: inline-block; transition: transform .18s ease;
+  }
+  details.step[open] > summary::before { transform: rotate(90deg); }
+  .n {
+    display: inline-block; min-width: 1.75em; height: 1.75em; line-height: 1.75em;
+    text-align: center; border-radius: 50%; background: #f3e6d8; color: #8a5a2b;
+    font-size: .78em; margin-right: .6em; font-weight: 600;
+  }
+  details.step > .body { padding: 0 1.25em .9em; }
+
+  details.more {
+    margin: .9em 0; background: var(--soft); border: 1px dashed #d8c9b6;
+    border-radius: 9px; padding: 0;
+  }
+  details.more > summary {
+    cursor: pointer; list-style: none; padding: .6em 1em;
+    display: block; color: #7a5636; font-size: .95em; user-select: none;
+  }
+  details.more > summary::-webkit-details-marker { display: none; }
+  details.more > summary::before {
+    content: "＋"; color: var(--accent); margin-right: .5em; display: inline-block;
+  }
+  details.more[open] > summary::before { content: "－"; }
+  details.more > .body { padding: 0 1.1em .8em; }
+
+  .ask { color: var(--accent); }
+  .hint { color: var(--muted); font-size: .88em; }
+</style>
+</head>
+<body>
+<p class="kicker">讲解稿 · 逐步展开</p>
+
+<h1>{{标题：一句话说清讲什么}}</h1>
+
+<blockquote>
+<p>{{一句话说明怎么用——例如：六步先只看骨架，卡在哪步就点哪步；步内还有"解惑"，文末有"拓展"和"自测"。}}</p>
+</blockquote>
+
+<h2>题目</h2>
+
+<p>{{题面，条件写完整，不省}}</p>
+
+$${{核心公式或求证目标}}$$
+
+<hr>
+
+<h2>解题思路</h2>
+
+<p class="roadmap">路线：① {{动作}} → ② {{动作}} → ③ {{动作}} → ④ {{动作}} → ⑤ {{动作}} → ⑥ {{动作}}</p>
+
+<!-- ===== 步骤块：复制这份，改 {{...}} ===== -->
+<details class="step">
+<summary><span class="n">①</span><strong>{{动作词}}</strong>：{{这一步的产出，一句话说清}}</summary>
+<div class="body">
+<p>{{该步的一句话理由}}</p>
+$${{该步的核心式子}}$$
+
+<!-- 可选：步内解惑 -->
+<details class="more">
+<summary><span class="ask">解惑(1)：</span>{{一个真问题}}<span class="hint">——想想再点开</span></summary>
+<div class="body">
+<p>{{解答}}</p>
+</div>
+</details>
+
+</div>
+</details>
+<!-- ===== 步骤块结束 ===== -->
+
+<details class="step">
+<summary><span class="n">②</span><strong>{{动作词}}</strong>：{{产出}}</summary>
+<div class="body">
+<p>{{理由}}</p>
+$${{式子}}$$
+</div>
+</details>
+
+<details class="step">
+<summary><span class="n">③</span><strong>{{动作词}}</strong>：{{产出}}</summary>
+<div class="body">
+<p>{{理由}}</p>
+$${{式子}}$$
+</div>
+</details>
+
+<details class="step">
+<summary><span class="n">④</span><strong>{{动作词}}</strong>：{{产出}}</summary>
+<div class="body">
+<p>{{理由}}</p>
+$${{式子}}$$
+</div>
+</details>
+
+<details class="step">
+<summary><span class="n">⑤</span><strong>{{动作词}}</strong>：{{产出}}</summary>
+<div class="body">
+<p>{{理由}}</p>
+$${{式子}}$$
+</div>
+</details>
+
+<details class="step">
+<summary><span class="n">⑥</span><strong>{{动作词}}</strong>：{{产出}}</summary>
+<div class="body">
+<p>{{理由}}</p>
+$${{式子}}$$
+
+<details class="more">
+<summary><span class="ask">解惑(2)：</span>{{问题}}<span class="hint">——想想再点开</span></summary>
+<div class="body">
+<p>{{解答}}</p>
+</div>
+</details>
+
+<p>{{收尾：得到结论}}</p>
+</div>
+</details>
+
+<hr>
+
+<details class="more">
+<summary><span class="ask">拓展(3)：</span>{{迁移方向}}<span class="hint">——想想再点开</span></summary>
+<div class="body">
+<p>{{同样的方法换个对象会怎样}}</p>
+</div>
+</details>
+
+<details class="more">
+<summary><span class="ask">自测(4)：</span>{{一个具体变式}}<span class="hint">——想想再点开</span></summary>
+<div class="body">
+<p>{{题目}}</p>
+<p><strong>答</strong>：{{答案}}</p>
+</div>
+</details>
+
+</body>
+</html>
