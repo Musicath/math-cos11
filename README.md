@@ -32,3 +32,7 @@ Claude Code 用 `~/.claude/skills/<name>/SKILL.md`，或打包 zip 上传。
 
 - frontmatter 的 `name` 必须是 kebab-case（本例 `yuxian-math-explainer`），目录名可以中文。
 - HTML 输出的样式已经写在 SKILL.md 里，模型不需要额外的模板文件。
+
+## License
+
+本仓库内容采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权，署名：羽弦。
