@@ -18,7 +18,20 @@ description: 羽弦数学讲解：当用户要求讲解数学题、生成教学�
 
 ## 输出形态（优先级从高到低）
 
-1. **可交互 HTML（默认）**：输出完整 HTML 文件，`<details>` 折叠、样式内联、公式用 MathJax。用户能点开每一步、每个解惑。
+1. **可交互 HTML（默认）**：输出完整 HTML 文件，`<details>` 折叠、公式用 MathJax，并内联下面的最小样式（不要自创样式）：
+
+   ```css
+   body{max-width:820px;margin:0 auto;padding:44px 26px 90px;background:#fdfdfc;color:#1f2328;font-family:"Noto Serif SC","Songti SC",Georgia,serif;font-size:17.5px;line-height:1.9}
+   h1{font-size:1.5em;border-bottom:3px solid #b4531f;padding-bottom:.4em}
+   h2{font-size:1.15em;border-left:4px solid #b4531f;padding-left:.5em;margin-top:2em}
+   details{margin:.8em 0;border:1px solid #e5e7eb;border-radius:10px;background:#fff}
+   summary{cursor:pointer;padding:.7em 1em;list-style:none}
+   summary::before{content:"▸";color:#b4531f;margin-right:.5em}
+   details[open]>summary::before{content:"▾"}
+   .body{padding:0 1.1em .9em}
+   .ask{color:#b4531f}
+   .hint{color:#6b7280;font-size:.88em}
+   ```
 2. **Markdown**：用 `<details><summary>…</summary>…</details>`，渲染器支持时可点。
 3. **纯文本**：用"标题 + 缩进正文"的两级结构。
 
