@@ -1,6 +1,6 @@
 # 羽弦数学讲解
 
-**版本：v0.2.0**
+**版本：v0.2.0**　｜　[English](README.en.md)
 
 镜像：[GitHub](https://github.com/Musicath/math-cos11)（主） · [GitCode](https://gitcode.com/musicath/math_cos11)（同步）
 
@@ -10,7 +10,8 @@
 
 | 文件 | 说明 |
 |---|---|
-| `SKILL.md` | skill 本体（frontmatter + 规则 + 样例 + 清单 + 最小样式） |
+| `SKILL.md` | skill 本体（中文版：frontmatter + 规则 + 样例 + 清单 + 最小样式） |
+| `SKILL.en.md` | 英文版（改名为 `SKILL.md` 即可安装） |
 
 ## 安装
 
