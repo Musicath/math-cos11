@@ -1,6 +1,8 @@
-﻿# 羽弦数学讲解
+# 羽弦数学讲解
 
 **版本：v0.2.0**
+
+镜像：[GitHub](https://github.com/Musicath/math-cos11)（主） · [GitCode](https://gitcode.com/musicath/math_cos11)（同步）
 
 一个用于数学题讲解的 agent skill：分层展开、步骤标题自解释、解惑先问后答，默认输出可交互的 HTML。
 
@@ -17,7 +19,7 @@
 把仓库放进扫描目录，例如：
 
 ```
-~/.dsh/skills/羽弦数学讲解/SKILL.md
+~/.dsh/skills/math-cos11/SKILL.md
 ```
 
 Claude Code 用 `~/.claude/skills/<name>/SKILL.md`，或打包 zip 上传。
